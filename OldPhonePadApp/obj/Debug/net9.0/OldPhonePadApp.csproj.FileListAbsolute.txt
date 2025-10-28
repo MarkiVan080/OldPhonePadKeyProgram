@@ -1,0 +1,15 @@
+C:\Users\markb\OldPhonePad\OldPhonePadApp\bin\Debug\net9.0\OldPhonePadApp.exe
+C:\Users\markb\OldPhonePad\OldPhonePadApp\bin\Debug\net9.0\OldPhonePadApp.deps.json
+C:\Users\markb\OldPhonePad\OldPhonePadApp\bin\Debug\net9.0\OldPhonePadApp.runtimeconfig.json
+C:\Users\markb\OldPhonePad\OldPhonePadApp\bin\Debug\net9.0\OldPhonePadApp.dll
+C:\Users\markb\OldPhonePad\OldPhonePadApp\bin\Debug\net9.0\OldPhonePadApp.pdb
+C:\Users\markb\OldPhonePad\OldPhonePadApp\obj\Debug\net9.0\OldPhonePadApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\markb\OldPhonePad\OldPhonePadApp\obj\Debug\net9.0\OldPhonePadApp.AssemblyInfoInputs.cache
+C:\Users\markb\OldPhonePad\OldPhonePadApp\obj\Debug\net9.0\OldPhonePadApp.AssemblyInfo.cs
+C:\Users\markb\OldPhonePad\OldPhonePadApp\obj\Debug\net9.0\OldPhonePadApp.csproj.CoreCompileInputs.cache
+C:\Users\markb\OldPhonePad\OldPhonePadApp\obj\Debug\net9.0\OldPhonePadApp.dll
+C:\Users\markb\OldPhonePad\OldPhonePadApp\obj\Debug\net9.0\refint\OldPhonePadApp.dll
+C:\Users\markb\OldPhonePad\OldPhonePadApp\obj\Debug\net9.0\OldPhonePadApp.pdb
+C:\Users\markb\OldPhonePad\OldPhonePadApp\obj\Debug\net9.0\OldPhonePadApp.genruntimeconfig.cache
+C:\Users\markb\OldPhonePad\OldPhonePadApp\obj\Debug\net9.0\ref\OldPhonePadApp.dll
+C:\Users\markb\OldPhonePad\OldPhonePadApp\obj\Debug\net9.0\OldPhonePadApp.sourcelink.json
